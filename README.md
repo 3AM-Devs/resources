@@ -34,6 +34,7 @@ This directory contains a collection of useful PDFs, tools, and other reference 
 
   - [Color Palette Generator](https://coolors.co/generate) — Generate color scheme for your UI
   - [Contrast Checker](https://coolors.co/contrast-checker/) — Checks the contrast between foreground and background
+  - [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) — Check WCAG 2.1/2.2 text contrast over semi-transparent scrims, 6-platform crop safe zones, and zero-CLS HTML5 video poster snippets
   - [UI Colors](https://uicolors.app/) — Create and customize beautiful Tailwind CSS color palettes
 
 
